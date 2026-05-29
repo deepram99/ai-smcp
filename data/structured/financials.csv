@@ -1,0 +1,2 @@
+financial_id,project_id,reporting_week,budget_baseline,forecast,variance,variance_reason
+F-200,P200,2026-05-25,4200000,4680000,480000,"Remediation work for API timeout, UAT defects, and audit evidence packaging."

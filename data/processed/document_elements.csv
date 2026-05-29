@@ -1,0 +1,43 @@
+element_id,doc_id,element_type,page_number,slide_number,sheet_name,row_number,section_title,text,image_path,table_json,bbox_json,element_order
+EL-DOC-REAL-P200-TXT-001-0001,DOC-REAL-P200-TXT-001,text,,,,,text,"P200 weekly delivery note: the Helios Oracle ERP Close Automation project remains red. The journal approval API timeout is still blocking automated close UAT. P100 test data refresh is late, P400 IAM role mapping is incomplete for journal approvers, and P300 reporting validation has not signed off. The recovery plan requires weekend UAT replay after dependency clearance.
+",,,,1
+EL-DOC-REAL-P200-CSV-001-0001,DOC-REAL-P200-CSV-001,table_row,,,,1,table_row,issue_id: I-203 | project_id: P200 | title: Journal approval API timeout blocks automated close | severity: critical | status: open | owner: Avery Patel | evidence_note: API calls fail during UAT approval routing,,"{""issue_id"": ""I-203"", ""project_id"": ""P200"", ""title"": ""Journal approval API timeout blocks automated close"", ""severity"": ""critical"", ""status"": ""open"", ""owner"": ""Avery Patel"", ""evidence_note"": ""API calls fail during UAT approval routing""}",,1
+EL-DOC-REAL-P200-CSV-001-0002,DOC-REAL-P200-CSV-001,table_row,,,,2,table_row,issue_id: I-204 | project_id: P200 | title: UAT reconciliation defects remain above exit threshold | severity: critical | status: open | owner: Priya Shah | evidence_note: Defect burn-down is behind the weekly recovery target,,"{""issue_id"": ""I-204"", ""project_id"": ""P200"", ""title"": ""UAT reconciliation defects remain above exit threshold"", ""severity"": ""critical"", ""status"": ""open"", ""owner"": ""Priya Shah"", ""evidence_note"": ""Defect burn-down is behind the weekly recovery target""}",,2
+EL-DOC-REAL-P200-JSON-001-0001,DOC-REAL-P200-JSON-001,json,,,,,json,"[
+  {
+    ""decision_id"": ""DEC-209"",
+    ""project_id"": ""P200"",
+    ""title"": ""Approve API hotfix and vendor escalation"",
+    ""status"": ""needed_this_week"",
+    ""owner"": ""Steering Committee"",
+    ""reason"": ""Journal approval API timeout blocks close automation UAT.""
+  },
+  {
+    ""decision_id"": ""DEC-210"",
+    ""project_id"": ""P200"",
+    ""title"": ""Authorize remediation budget drawdown"",
+    ""status"": ""needed_this_week"",
+    ""owner"": ""Finance Sponsor"",
+    ""reason"": ""Remediation work is driving forecast above baseline.""
+  }
+]",,,,1
+EL-DOC-SAMPLE-PPTX-001-0001,DOC-SAMPLE-PPTX-001,slide,,1,,,slide_1,P200 steerco update Weekend UAT replay depends on P100 refresh and P400 role mapping completion. P300 reporting validation must sign off before replay.,,,,1
+EL-DOC-SAMPLE-HTML-001-0001,DOC-SAMPLE-HTML-001,title,,,,,title,P200 Status Page,,,,1
+EL-DOC-SAMPLE-HTML-001-0002,DOC-SAMPLE-HTML-001,h1,,,,,h1,P200 Delivery Status,,,,2
+EL-DOC-SAMPLE-HTML-001-0003,DOC-SAMPLE-HTML-001,p,,,,,p,P200 remains red because the journal approval API timeout is still blocking automated close UAT.,,,,3
+EL-DOC-SAMPLE-HTML-001-0004,DOC-SAMPLE-HTML-001,p,,,,,p,"The weekend UAT replay can proceed after P100 refresh, P400 IAM role mapping, and P300 reporting validation are cleared.",,,,4
+EL-DOC-SAMPLE-HTML-001-0005,DOC-SAMPLE-HTML-001,p,,,,,p,The current recovery message is intended for steering review.,,,,5
+EL-DOC-TMP-PPTX-001-0001,DOC-TMP-PPTX-001,slide_title,,1,,,slide_1,P200 steerco update,,,,1
+EL-DOC-TMP-PPTX-001-0002,DOC-TMP-PPTX-001,slide_body,,1,,,slide_1,Weekend UAT replay depends on P100 refresh and P400 role mapping completion.,,,,2
+EL-DOC-TMP-HTML-001-0001,DOC-TMP-HTML-001,title,,,,,title,P200 Status,,,,1
+EL-DOC-TMP-HTML-001-0002,DOC-TMP-HTML-001,h1,,,,,h1,P200 Delivery Status,,,,2
+EL-DOC-TMP-HTML-001-0003,DOC-TMP-HTML-001,p,,,,,p,P200 remains red because journal approval API timeout persists.,,,,3
+EL-DOC-TMP-HTML-001-0004,DOC-TMP-HTML-001,p,,,,,p,Weekend replay can proceed after dependency clearance.,,,,4
+EL-DOC-TMP-DOCX-001-0001,DOC-TMP-DOCX-001,heading,,,,,heading,P200 remains red due to API timeout.,,,,1
+EL-DOC-TMP-DOCX-001-0002,DOC-TMP-DOCX-001,paragraph,,,,,paragraph,Weekend replay depends on P100 refresh.,,,,2
+EL-DOC-TMP-XLSX-001-0001,DOC-TMP-XLSX-001,sheet_header,,,Sheet1,1,Sheet1,"sheet_name: Sheet1 | headers: action_id, project_id, column_3, owner, owner_2",,,,1
+EL-DOC-TMP-XLSX-001-0002,DOC-TMP-XLSX-001,sheet_row,,,Sheet1,2,Sheet1,action_id: A-301 | project_id: P200 | column_3: Weekend replay after dependency clearance | owner: Avery Patel | owner_2: Backup Owner,,"{""action_id"": ""A-301"", ""project_id"": ""P200"", ""column_3"": ""Weekend replay after dependency clearance"", ""owner"": ""Avery Patel"", ""owner_2"": ""Backup Owner""}",,2
+EL-DOC-TMP-PDF-001-0001,DOC-TMP-PDF-001,page,1,,,,page_text,PDF briefing: P200 red because IAM role mapping remains incomplete.,,,,1
+EL-DOC-TMP-PDF-OCR-001-0001,DOC-TMP-PDF-OCR-001,page,1,,,,page_ocr,OCR fallback extracted this line.,,,,1
+EL-DOC-OCR-DEMO-PDF-001-0001,DOC-OCR-DEMO-PDF-001,page,,,,,page,PDF file parsed but no text was extracted. OCR is unavailable or returned empty text.,,,,1
+EL-DOC-OCR-DEMO-PDF-002-0001,DOC-OCR-DEMO-PDF-002,page,1,,,,page_ocr,"P200 SCANNED STATUS UPDATE Weekend UAT replay owner: Avery Patel Backup Owner: Riley Chen Blocking items: P100 refresh, P400 role mapping, P300 validation This file is image-based to test OCR fallback.",,,,1

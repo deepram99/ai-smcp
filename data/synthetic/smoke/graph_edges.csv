@@ -1,0 +1,8 @@
+edge_id,source_node_id,source_node_type,target_node_id,target_node_type,relationship_type,project_id,program_id,weight,confidence,evidence_id,active_flag
+GE-001,P200,project,I-203,issue,blocks,P200,PGM-APEX,1.0,0.95,EV-221,True
+GE-002,I-203,issue,M-207,milestone,affects_milestone,P200,PGM-APEX,1.0,0.95,EV-221,True
+GE-003,P200,project,D-104,dependency,depends_on,P200,PGM-APEX,1.0,0.95,EV-219,True
+GE-004,D-104,dependency,P400,project,depends_on,P200,PGM-APEX,1.0,0.95,EV-219,True
+GE-005,I-203,issue,DEC-209,decision,requires_decision,P200,PGM-APEX,1.0,0.95,EV-221,True
+GE-006,I-203,issue,EV-221,evidence,supported_by_evidence,P200,PGM-APEX,1.0,0.95,EV-221,True
+GE-007,D-104,dependency,EV-219,evidence,supported_by_evidence,P200,PGM-APEX,1.0,0.95,EV-219,True

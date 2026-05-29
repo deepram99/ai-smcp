@@ -1,0 +1,22 @@
+AI-SMCP setup completed.
+
+Root:
+  C:\ai-smcp
+
+Start here:
+  C:\ai-smcp\CODEX_START_HERE.md
+
+Codex prompt:
+  C:\ai-smcp\docs\PM_Tower_MCP_Codex_Prompt_C_ai_smcp.md
+
+Codex prompt text:
+  C:\ai-smcp\docs\PM_Tower_MCP_Codex_Prompt_C_ai_smcp.txt
+
+Runbook:
+  C:\ai-smcp\docs\RUNBOOK.md
+
+Next step:
+  Paste the Codex prompt into Codex and ask it to implement the smoke-mode end-to-end path first.
+
+Generated:
+  2026-05-26 18:12:24

@@ -1,0 +1,1 @@
+P200 weekly delivery note: the Helios Oracle ERP Close Automation project remains red. The journal approval API timeout is still blocking automated close UAT. P100 test data refresh is late, P400 IAM role mapping is incomplete for journal approvers, and P300 reporting validation has not signed off. The recovery plan requires weekend UAT replay after dependency clearance.

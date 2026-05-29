@@ -1,0 +1,9 @@
+evidence_id,source_type,source_id,evidence_text,evidence_strength,access_scope
+EV-218,dependency,D-101,P100 test data refresh missed the required-by date and prevents P200 UAT replay.,high,internal
+EV-219,dependency,D-104,P400 IAM role mapping remains incomplete for journal approver roles.,high,steering_committee
+EV-220,dependency,D-108,"P300 reporting validation is not signed off, blocking finance reporting acceptance.",medium,internal
+EV-221,issue,I-203,Journal approval API timeout causes approval calls to fail during close automation UAT.,high,internal
+EV-222,issue,I-204,UAT reconciliation defects increased above exit threshold this week.,high,internal
+EV-223,audit,AUD-200,Audit evidence package is incomplete for automated journal approval controls.,medium,restricted
+EV-224,financial,F-200,P200 forecast is 480000 over baseline due to remediation work.,high,pm_leadership
+EV-225,status,SS-200-CURR,P200 changed from amber last week to red this week because blockers worsened and dependencies missed dates.,high,internal

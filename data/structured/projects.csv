@@ -1,0 +1,6 @@
+project_id,project_name,program_id,pm,status_color,access_scope
+P100,Data Center Exit,PGM-APEX,Riley Chen,amber,internal
+P200,Helios Oracle ERP Close Automation,PGM-APEX,Avery Patel,red,internal
+P300,Finance Reporting Modernization,PGM-APEX,Samira Okafor,amber,internal
+P400,Identity Access Remediation,PGM-APEX,Noah Williams,red,internal
+P500,Treasury Data Controls,PGM-APEX,Lee Gomez,green,internal

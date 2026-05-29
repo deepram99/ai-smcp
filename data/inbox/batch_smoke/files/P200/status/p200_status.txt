@@ -1,0 +1,1 @@
+P200 - Helios Oracle ERP Close Automation is red this week. The journal approval API timeout persists, UAT reconciliation defects are above exit threshold, and dependencies from P100, P300, and P400 are blocking recovery.

@@ -1,0 +1,2 @@
+Parquet write unavailable: ("Expected bytes, got a 'int' object", 'Conversion failed for column page_number with type object')
+CSV sidecar written to document_elements.csv

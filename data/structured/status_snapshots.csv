@@ -1,0 +1,3 @@
+snapshot_id,project_id,reporting_week,status_color,summary
+SS-200-PREV,P200,2026-05-18,amber,"P200 was amber: API latency was emerging, UAT defects were trending down, and dependencies were being monitored."
+SS-200-CURR,P200,2026-05-25,red,"P200 moved to red after journal approval API timeout persisted, UAT reconciliation defects rose, IAM role mapping and test data dependencies missed required dates, and audit evidence remained incomplete."

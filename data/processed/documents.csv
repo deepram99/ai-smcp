@@ -1,0 +1,14 @@
+doc_id,raw_file_id,project_id,program_id,artifact_type,title,author,created_at,reporting_week,source_system,confidentiality,access_scope,authoritative_flag,document_status,active_flag
+DOC-REAL-P200-TXT-001,REAL-P200-TXT-001,P200,PGM-APEX,status_note,p200_weekly_note,Avery Patel,2026-05-25,2026-05-25,local_file,internal,internal,True,active,True
+DOC-REAL-P200-CSV-001,REAL-P200-CSV-001,P200,PGM-APEX,issue_log,p200_issue_extract,PMO Analyst,2026-05-25,2026-05-25,local_file,internal,pm_leadership,True,active,True
+DOC-REAL-P200-JSON-001,REAL-P200-JSON-001,P200,PGM-APEX,decision_log,p200_decisions,Steering Committee,2026-05-25,2026-05-25,local_file,internal,steering_committee,True,active,True
+DOC-SAMPLE-PPTX-001,SAMPLE-PPTX-001,P200,PGM-APEX,status_deck,p200_steerco_update,PMO,2026-05-25,2026-05-25,sample_batch,internal,internal,True,active,True
+DOC-SAMPLE-HTML-001,SAMPLE-HTML-001,P200,PGM-APEX,status_page,p200_status_page,PMO,2026-05-25,2026-05-25,sample_batch,internal,internal,True,active,True
+DOC-TMP-PPTX-001,TMP-PPTX-001,P200,PGM-APEX,status_deck,p200_steerco,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-TMP-HTML-001,TMP-HTML-001,P200,PGM-APEX,status_page,p200_status,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-TMP-DOCX-001,TMP-DOCX-001,P200,PGM-APEX,status_note,p200_update,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-TMP-XLSX-001,TMP-XLSX-001,P200,PGM-APEX,action_log,p200_actions,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-TMP-PDF-001,TMP-PDF-001,P200,PGM-APEX,briefing,p200_summary,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-TMP-PDF-OCR-001,TMP-PDF-OCR-001,P200,PGM-APEX,briefing,scan_like,pytest,2026-05-25,2026-05-25,pytest,internal,internal,True,active,True
+DOC-OCR-DEMO-PDF-001,OCR-DEMO-PDF-001,P200,PGM-APEX,status_note,p200_scanned_update,codex,2026-05-25,2026-05-25,ocr_demo,internal,internal,True,active,True
+DOC-OCR-DEMO-PDF-002,OCR-DEMO-PDF-002,P200,PGM-APEX,status_note,p200_scanned_update,codex,2026-05-25,2026-05-25,ocr_demo,internal,internal,True,active,True

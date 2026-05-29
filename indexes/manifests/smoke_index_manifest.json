@@ -1,0 +1,8 @@
+{
+  "mode": "smoke",
+  "dense_backend": "faiss-ready fallback vectors (FAISS import available)",
+  "faiss_available": true,
+  "embedding_count": 36,
+  "keyword_docs": 36,
+  "graph_edges": 7
+}

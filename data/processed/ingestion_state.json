@@ -1,0 +1,785 @@
+{
+  "batch_smoke/P200/status/p200_status.txt": {
+    "sha256": "04c61153add558155ee092005b03cdd2ee5cb0263a8088245dfd7827298978c4",
+    "processed_at": 1779845529.5419686,
+    "metadata": {
+      "source_file_id": "SMOKE-P200-STATUS-001",
+      "relative_path": "P200/status/p200_status.txt",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status",
+      "source_system": "synthetic_smoke",
+      "created_by": "synthetic",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "linked_project_ids": [
+        "P100",
+        "P300",
+        "P400"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209",
+        "DEC-210"
+      ],
+      "authoritative_flag": true
+    }
+  },
+  "batch_real_smoke/P200/status/p200_weekly_note.txt": {
+    "sha256": "5be4a6d72dde17ed5dd9adc5004659df0a257f5898175182abeae080efe5b595",
+    "processed_at": 1779851566.6704493,
+    "metadata": {
+      "source_file_id": "REAL-P200-TXT-001",
+      "relative_path": "P200/status/p200_weekly_note.txt",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "local_file",
+      "created_by": "Avery Patel",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "linked_project_ids": [
+        "P100",
+        "P300",
+        "P400"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_real_smoke/P200/issues/p200_issue_extract.csv": {
+    "sha256": "e15ddcd498e185168772543a309cda14f4c5d5b81d361f7fdae8689d38a21cb6",
+    "processed_at": 1779851566.6824684,
+    "metadata": {
+      "source_file_id": "REAL-P200-CSV-001",
+      "relative_path": "P200/issues/p200_issue_extract.csv",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "issue_log",
+      "source_system": "local_file",
+      "created_by": "PMO Analyst",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "pm_leadership",
+      "linked_project_ids": [
+        "P200"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_real_smoke/P200/decisions/p200_decisions.json": {
+    "sha256": "bee57f60cb3ffeff0a6e862341af02cda729650aba2b6cd3b0752945e5e82015",
+    "processed_at": 1779851566.6921215,
+    "metadata": {
+      "source_file_id": "REAL-P200-JSON-001",
+      "relative_path": "P200/decisions/p200_decisions.json",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "decision_log",
+      "source_system": "local_file",
+      "created_by": "Steering Committee",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "steering_committee",
+      "linked_project_ids": [
+        "P200"
+      ],
+      "linked_issue_ids": [
+        "I-203"
+      ],
+      "linked_decision_ids": [
+        "DEC-209",
+        "DEC-210"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_office_pdf/P200/docs/p200_update.docx": {
+    "sha256": "9466517ce591fc8bdc34b39721741e513853c0858a5847276f3fb003e67f66fb",
+    "processed_at": 1779864312.8374636,
+    "metadata": {
+      "source_file_id": "TMP-DOCX-001",
+      "relative_path": "P200/docs/p200_update.docx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_office_pdf/P200/sheets/p200_actions.xlsx": {
+    "sha256": "c6c624fe853a95641459d33404e7fd6f737281d3baf48bbbc96ad2927084c7f4",
+    "processed_at": 1779864312.8553429,
+    "metadata": {
+      "source_file_id": "TMP-XLSX-001",
+      "relative_path": "P200/sheets/p200_actions.xlsx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "action_log",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_office_pdf/P200/pdf/p200_summary.pdf": {
+    "sha256": "4b6455506b74d40cc6b4d24ee08b5afe7f527a00029546a1f213da87208675a3",
+    "processed_at": 1779864312.8871608,
+    "metadata": {
+      "source_file_id": "TMP-PDF-001",
+      "relative_path": "P200/pdf/p200_summary.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_pptx_html/P200/decks/p200_steerco.pptx": {
+    "sha256": "540a51fad8bb7984b8720ce4917ec13e1ea79102e771273b6a2ba4adcbc3257a",
+    "processed_at": 1779864312.6660564,
+    "metadata": {
+      "source_file_id": "TMP-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "batch_pptx_html/P200/html/p200_status.html": {
+    "sha256": "68ec934acd8f0c10f61922bb6f8d121963343b550fe49a8aac9d7f6461a79581",
+    "processed_at": 1779864312.680484,
+    "metadata": {
+      "source_file_id": "TMP-HTML-001",
+      "relative_path": "P200/html/p200_status.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-4\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/decks/p200_steerco.pptx": {
+    "sha256": "8b8fff9b56a1eb5a57c969b7955192f423b7b0b8571205f862e4856f1ee43bc3",
+    "processed_at": 1779864374.078777,
+    "metadata": {
+      "source_file_id": "TMP-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-4\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/html/p200_status.html": {
+    "sha256": "68ec934acd8f0c10f61922bb6f8d121963343b550fe49a8aac9d7f6461a79581",
+    "processed_at": 1779864374.078777,
+    "metadata": {
+      "source_file_id": "TMP-HTML-001",
+      "relative_path": "P200/html/p200_status.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-5\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/docs/p200_update.docx": {
+    "sha256": "c66603b007cbd358168408dd7be6d156c33476f6d8ca13242be79047083ec061",
+    "processed_at": 1779864374.271152,
+    "metadata": {
+      "source_file_id": "TMP-DOCX-001",
+      "relative_path": "P200/docs/p200_update.docx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-5\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/sheets/p200_actions.xlsx": {
+    "sha256": "d8744dc00338d24424a8c99d26cc1be0d6cb7a9ffc072cda36ef330139f4069c",
+    "processed_at": 1779864374.2900243,
+    "metadata": {
+      "source_file_id": "TMP-XLSX-001",
+      "relative_path": "P200/sheets/p200_actions.xlsx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "action_log",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-5\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/pdf/p200_summary.pdf": {
+    "sha256": "f208a27314e294ea99745c599f4dbf8b161636e7f1a1d8ad5e4f94062a1f550b",
+    "processed_at": 1779864374.305844,
+    "metadata": {
+      "source_file_id": "TMP-PDF-001",
+      "relative_path": "P200/pdf/p200_summary.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-5\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/decks/p200_steerco.pptx": {
+    "sha256": "8b8fff9b56a1eb5a57c969b7955192f423b7b0b8571205f862e4856f1ee43bc3",
+    "processed_at": 1779864374.540988,
+    "metadata": {
+      "source_file_id": "TMP-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-5\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/html/p200_status.html": {
+    "sha256": "68ec934acd8f0c10f61922bb6f8d121963343b550fe49a8aac9d7f6461a79581",
+    "processed_at": 1779864374.5419931,
+    "metadata": {
+      "source_file_id": "TMP-HTML-001",
+      "relative_path": "P200/html/p200_status.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_real_smoke::P200/status/p200_weekly_note.txt": {
+    "sha256": "5be4a6d72dde17ed5dd9adc5004659df0a257f5898175182abeae080efe5b595",
+    "processed_at": 1779864374.7214642,
+    "metadata": {
+      "source_file_id": "REAL-P200-TXT-001",
+      "relative_path": "P200/status/p200_weekly_note.txt",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "local_file",
+      "created_by": "Avery Patel",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "linked_project_ids": [
+        "P100",
+        "P300",
+        "P400"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_real_smoke::P200/issues/p200_issue_extract.csv": {
+    "sha256": "e15ddcd498e185168772543a309cda14f4c5d5b81d361f7fdae8689d38a21cb6",
+    "processed_at": 1779864374.7214642,
+    "metadata": {
+      "source_file_id": "REAL-P200-CSV-001",
+      "relative_path": "P200/issues/p200_issue_extract.csv",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "issue_log",
+      "source_system": "local_file",
+      "created_by": "PMO Analyst",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "pm_leadership",
+      "linked_project_ids": [
+        "P200"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_real_smoke::P200/decisions/p200_decisions.json": {
+    "sha256": "bee57f60cb3ffeff0a6e862341af02cda729650aba2b6cd3b0752945e5e82015",
+    "processed_at": 1779864374.7214642,
+    "metadata": {
+      "source_file_id": "REAL-P200-JSON-001",
+      "relative_path": "P200/decisions/p200_decisions.json",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "decision_log",
+      "source_system": "local_file",
+      "created_by": "Steering Committee",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "steering_committee",
+      "linked_project_ids": [
+        "P200"
+      ],
+      "linked_issue_ids": [
+        "I-203"
+      ],
+      "linked_decision_ids": [
+        "DEC-209",
+        "DEC-210"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_pptx_html::P200/decks/p200_steerco_update.pptx": {
+    "sha256": "9932d0c3d76c335a7eba982cf3b0a0202f023f513e428a787d0bd0bb338b2929",
+    "processed_at": 1779864800.3187943,
+    "metadata": {
+      "source_file_id": "SAMPLE-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco_update.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "sample_batch",
+      "created_by": "PMO",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "linked_project_ids": [
+        "P100",
+        "P300",
+        "P400"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209",
+        "DEC-210"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_pptx_html::P200/html/p200_status_page.html": {
+    "sha256": "0f5d9e2b62af8c867808e23a435987c5d2b410c4a842719970b309681bc6fbd1",
+    "processed_at": 1779864800.3300178,
+    "metadata": {
+      "source_file_id": "SAMPLE-HTML-001",
+      "relative_path": "P200/html/p200_status_page.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "sample_batch",
+      "created_by": "PMO",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "linked_project_ids": [
+        "P200"
+      ],
+      "linked_issue_ids": [
+        "I-203",
+        "I-204"
+      ],
+      "linked_decision_ids": [
+        "DEC-209"
+      ],
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-6\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/docs/p200_update.docx": {
+    "sha256": "8b903c089c642824ec4279047d92588ab60b31cbc4980f97da1ee5fe8a82675f",
+    "processed_at": 1779867555.6167,
+    "metadata": {
+      "source_file_id": "TMP-DOCX-001",
+      "relative_path": "P200/docs/p200_update.docx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-6\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/sheets/p200_actions.xlsx": {
+    "sha256": "14070c454437782d4bf80c26a7046690f826c2c79d72d4918a0bf3099e6d8819",
+    "processed_at": 1779867555.6378548,
+    "metadata": {
+      "source_file_id": "TMP-XLSX-001",
+      "relative_path": "P200/sheets/p200_actions.xlsx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "action_log",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-6\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/pdf/p200_summary.pdf": {
+    "sha256": "e044287a605ec7a45237e728981e55b61da4b8067d197a10a8b93fe1bd48bc1c",
+    "processed_at": 1779867555.682661,
+    "metadata": {
+      "source_file_id": "TMP-PDF-001",
+      "relative_path": "P200/pdf/p200_summary.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-7\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/decks/p200_steerco.pptx": {
+    "sha256": "1c1c500ca0cf1728b4c410855b115c578500a225c3f5a95fffe3d1bf92945205",
+    "processed_at": 1779868376.5079732,
+    "metadata": {
+      "source_file_id": "TMP-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-7\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/html/p200_status.html": {
+    "sha256": "68ec934acd8f0c10f61922bb6f8d121963343b550fe49a8aac9d7f6461a79581",
+    "processed_at": 1779868376.5100923,
+    "metadata": {
+      "source_file_id": "TMP-HTML-001",
+      "relative_path": "P200/html/p200_status.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-8\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/docs/p200_update.docx": {
+    "sha256": "d6861aaa4e9c6b0714d698a0337fa818d7520108813dc303de83d0797b29736f",
+    "processed_at": 1779868377.3215103,
+    "metadata": {
+      "source_file_id": "TMP-DOCX-001",
+      "relative_path": "P200/docs/p200_update.docx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-8\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/sheets/p200_actions.xlsx": {
+    "sha256": "695f95ab811af76302b1d7275a3616478d6d3672e25a787ccbf7b39fe730c879",
+    "processed_at": 1779868377.338354,
+    "metadata": {
+      "source_file_id": "TMP-XLSX-001",
+      "relative_path": "P200/sheets/p200_actions.xlsx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "action_log",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-8\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/pdf/p200_summary.pdf": {
+    "sha256": "6001286d12d8fd29d1adcb738d6288eb747c2190b497cd03f715e222b41d2580",
+    "processed_at": 1779868377.3704612,
+    "metadata": {
+      "source_file_id": "TMP-PDF-001",
+      "relative_path": "P200/pdf/p200_summary.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-9\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/decks/p200_steerco.pptx": {
+    "sha256": "fb9ecf87bed8855fa5599ab7127239c8f65b9bba5792a9507f2534d4204110b0",
+    "processed_at": 1779868399.7272956,
+    "metadata": {
+      "source_file_id": "TMP-PPTX-001",
+      "relative_path": "P200/decks/p200_steerco.pptx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_deck",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-9\\test_pptx_html_ingestion_batch0\\batch_pptx_html::P200/html/p200_status.html": {
+    "sha256": "68ec934acd8f0c10f61922bb6f8d121963343b550fe49a8aac9d7f6461a79581",
+    "processed_at": 1779868399.7316859,
+    "metadata": {
+      "source_file_id": "TMP-HTML-001",
+      "relative_path": "P200/html/p200_status.html",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_page",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-10\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/docs/p200_update.docx": {
+    "sha256": "cf144a2ca9ddee3af3aa83ab2ed54e86c0ee68027045045f5be249e8e31aed86",
+    "processed_at": 1779868551.861098,
+    "metadata": {
+      "source_file_id": "TMP-DOCX-001",
+      "relative_path": "P200/docs/p200_update.docx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-10\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/sheets/p200_actions.xlsx": {
+    "sha256": "bb726dfe673510f9de7b3bccccf634420b3153f2a6992353fa3d716860141e30",
+    "processed_at": 1779868551.8809764,
+    "metadata": {
+      "source_file_id": "TMP-XLSX-001",
+      "relative_path": "P200/sheets/p200_actions.xlsx",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "action_log",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-10\\test_docx_xlsx_pdf_ingestion_b0\\batch_office_pdf::P200/pdf/p200_summary.pdf": {
+    "sha256": "78711b76bb4feb14d1be7fb6ae66dcac5fef6ef8a9d24b2938705734472629b3",
+    "processed_at": 1779868551.9019892,
+    "metadata": {
+      "source_file_id": "TMP-PDF-001",
+      "relative_path": "P200/pdf/p200_summary.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\Users\\deepr\\AppData\\Local\\Temp\\pytest-of-deepr\\pytest-10\\test_pdf_ocr_fallback_is_used_0\\batch_pdf_ocr::P200/pdf/scan_like.pdf": {
+    "sha256": "54f90a9166a7a0b4520dbc248d0ed6d7aeeeac1f4a5acbca4ab00bad25b4c31d",
+    "processed_at": 1779868552.8244233,
+    "metadata": {
+      "source_file_id": "TMP-PDF-OCR-001",
+      "relative_path": "P200/pdf/scan_like.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "briefing",
+      "source_system": "pytest",
+      "created_by": "pytest",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  },
+  "C:\\ai-smcp\\data\\inbox\\batch_ocr_demo::P200/pdf/p200_scanned_update.pdf": {
+    "sha256": "5682fad466e724437d03ea1a356a6b937f9500a89112b9769344008922429794",
+    "processed_at": 1780015242.283318,
+    "metadata": {
+      "source_file_id": "OCR-DEMO-PDF-002",
+      "relative_path": "P200/pdf/p200_scanned_update.pdf",
+      "project_id": "P200",
+      "program_id": "PGM-APEX",
+      "artifact_type": "status_note",
+      "source_system": "ocr_demo",
+      "created_by": "codex",
+      "created_at": "2026-05-25",
+      "reporting_week": "2026-05-25",
+      "confidentiality": "internal",
+      "access_scope": "internal",
+      "authoritative_flag": true
+    },
+    "parser_status": "processed"
+  }
+}

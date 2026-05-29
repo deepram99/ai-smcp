@@ -1,0 +1,9 @@
+server:
+  name: ai-smcp-pm-tower
+  transport: stdio
+  entrypoint: C:/ai-smcp/mcp_server/server.py
+
+tools:
+  control_plane: business_level
+  default_data_mode: smoke
+

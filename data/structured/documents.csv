@@ -1,0 +1,9 @@
+doc_id,raw_file_id,project_id,program_id,artifact_type,title,author,created_at,reporting_week,source_system,confidentiality,access_scope,authoritative_flag,document_status,active_flag
+DOC-EV-218,,P200,PGM-APEX,dependency,P100 test data refresh missed the required-by date and prevents P200 UAT replay.,synthetic,2026-05-25,2026-05-25,synthetic,internal,internal,True,active,True
+DOC-EV-219,,P200,PGM-APEX,dependency,P400 IAM role mapping remains incomplete for journal approver roles.,synthetic,2026-05-25,2026-05-25,synthetic,internal,steering_committee,True,active,True
+DOC-EV-220,,P200,PGM-APEX,dependency,"P300 reporting validation is not signed off, blocking finance reporting acceptan",synthetic,2026-05-25,2026-05-25,synthetic,internal,internal,True,active,True
+DOC-EV-221,,P200,PGM-APEX,issue,Journal approval API timeout causes approval calls to fail during close automati,synthetic,2026-05-25,2026-05-25,synthetic,internal,internal,True,active,True
+DOC-EV-222,,P200,PGM-APEX,issue,UAT reconciliation defects increased above exit threshold this week.,synthetic,2026-05-25,2026-05-25,synthetic,internal,internal,True,active,True
+DOC-EV-223,,P200,PGM-APEX,audit,Audit evidence package is incomplete for automated journal approval controls.,synthetic,2026-05-25,2026-05-25,synthetic,internal,restricted,True,active,True
+DOC-EV-224,,P200,PGM-APEX,financial,P200 forecast is 480000 over baseline due to remediation work.,synthetic,2026-05-25,2026-05-25,synthetic,internal,pm_leadership,True,active,True
+DOC-EV-225,,P200,PGM-APEX,status,P200 changed from amber last week to red this week because blockers worsened and,synthetic,2026-05-25,2026-05-25,synthetic,internal,internal,True,active,True

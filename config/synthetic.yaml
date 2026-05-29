@@ -1,0 +1,28 @@
+mode: smoke
+random_seed: 42
+
+smoke:
+  programs: 3
+  projects_per_program: 4
+  reporting_weeks: 8
+  chunks_target: 1000
+
+scenario:
+  programs: 10
+  projects_per_program: 10
+  reporting_weeks: 26
+  chunks_target: 25000
+
+stress:
+  programs: 10
+  projects_per_program: 100
+  reporting_weeks: 26
+  chunks_target: 250000
+
+imperfections:
+  stale_status_rate: 0.10
+  contradiction_rate: 0.08
+  missing_owner_rate: 0.05
+  duplicate_issue_rate: 0.07
+  hidden_risk_rate: 0.12
+  weak_evidence_rate: 0.15

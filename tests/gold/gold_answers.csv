@@ -1,0 +1,9 @@
+question_id,gold_answer_summary
+SQ-001,Avery Patel is PM for P200.
+SQ-002,"P200 is red due to API timeout, UAT reconciliation defects, P100/P400/P300 dependencies, audit evidence gap, and budget variance; it changed from amber to red; DEC-209 and DEC-210 are needed."
+SQ-003,The weekly delivery note says weekend UAT replay is required after dependency clearance.
+SQ-004,The ingested decision log lists DEC-209 and DEC-210.
+SQ-005,The ingested issue extract lists I-203 and I-204.
+SQ-006,"The status deck says weekend UAT replay depends on P100 refresh, P400 role mapping, and P300 sign-off."
+SQ-007,The HTML status page says P200 remains red due to the API timeout and that replay can proceed after dependencies clear.
+SQ-008,"The ingested action log says weekend replay after dependency clearance is owned by Avery Patel, with Backup Owner also listed."

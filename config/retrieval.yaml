@@ -1,0 +1,25 @@
+retrieval:
+  use_naive: true
+  use_dense_faiss: true
+  use_structured: true
+  use_graph: true
+  use_lazy_graph: true
+  use_rrf: true
+  use_cross_encoder: true
+
+top_k:
+  dense: 50
+  keyword: 50
+  structured: 50
+  graph: 50
+  rrf: 40
+  rerank: 12
+  answer_evidence: 8
+
+rrf:
+  k: 60
+
+graph:
+  initial_hops: 1
+  lazy_hops: 2
+  max_nodes: 200

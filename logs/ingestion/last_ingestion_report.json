@@ -1,0 +1,36 @@
+{
+  "batch_path": "C:/ai-smcp/data/inbox/batch_ocr_demo",
+  "status": "completed",
+  "processed_file_count": 1,
+  "skipped_unchanged_file_count": 0,
+  "unsupported_file_count": 0,
+  "failed_file_count": 0,
+  "processed": [
+    {
+      "source_file_id": "OCR-DEMO-PDF-002",
+      "relative_path": "P200/pdf/p200_scanned_update.pdf",
+      "sha256": "5682fad466e724437d03ea1a356a6b937f9500a89112b9769344008922429794",
+      "parser_status": "processed",
+      "chunk_count": 1,
+      "element_count": 1
+    }
+  ],
+  "errors": [],
+  "unsupported": [],
+  "new_rows": {
+    "raw_files": 1,
+    "documents": 1,
+    "document_elements": 1,
+    "doc_chunks": 1,
+    "row_narratives": 0
+  },
+  "index_report": {
+    "mode": "smoke",
+    "dense_backend": "faiss-ready fallback vectors (FAISS import available)",
+    "faiss_available": true,
+    "embedding_count": 36,
+    "keyword_docs": 36,
+    "graph_edges": 7
+  },
+  "elapsed_ms": 1926.5
+}

@@ -1,0 +1,30 @@
+chunking:
+  chunk_size_tokens: 600
+  chunk_overlap_tokens: 100
+
+processing:
+  skip_unchanged_files: true
+  store_original_files: true
+  generate_thumbnails: true
+  run_ocr: true
+  rebuild_indexes_after_batch: true
+
+versions:
+  parser_version: v1
+  chunker_version: v1
+
+supported_file_types:
+  - pdf
+  - txt
+  - csv
+  - json
+  - html
+  - docx
+  - pptx
+  - xlsx
+  - eml
+  - png
+  - jpg
+  - jpeg
+  - tif
+  - tiff

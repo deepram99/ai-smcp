@@ -1,0 +1,12 @@
+benchmark:
+  default_set: smoke
+  pass_thresholds:
+    recall_at_10: 0.70
+    evidence_coverage: 0.70
+    unsupported_claims_max: 0
+    citation_accuracy: 0.90
+  timeout_thresholds_ms:
+    smoke_question_total: 15000
+    faiss_search: 1000
+    keyword_search: 1000
+    graph_expansion: 3000

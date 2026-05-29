@@ -1,0 +1,22 @@
+ollama:
+  base_url: http://localhost:11434
+  timeout_seconds: 120
+
+embedding:
+  provider: ollama
+  model: bge-m3
+  alternates:
+    - nomic-embed-text
+    - mxbai-embed-large
+  batch_size: 32
+  cache_enabled: true
+
+generation:
+  provider: ollama
+  model: llama3.2:1b
+  temperature: 0.1
+
+judge:
+  provider: ollama
+  model: llama3.2:1b
+  temperature: 0.0

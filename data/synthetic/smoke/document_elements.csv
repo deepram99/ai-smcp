@@ -1,0 +1,9 @@
+element_id,doc_id,element_type,page_number,slide_number,sheet_name,row_number,section_title,text,image_path,table_json,bbox_json,element_order
+EL-EV-218,DOC-EV-218,paragraph,,,,,dependency,P100 test data refresh missed the required-by date and prevents P200 UAT replay.,,,,1
+EL-EV-219,DOC-EV-219,paragraph,,,,,dependency,P400 IAM role mapping remains incomplete for journal approver roles.,,,,2
+EL-EV-220,DOC-EV-220,paragraph,,,,,dependency,"P300 reporting validation is not signed off, blocking finance reporting acceptance.",,,,3
+EL-EV-221,DOC-EV-221,paragraph,,,,,issue,Journal approval API timeout causes approval calls to fail during close automation UAT.,,,,4
+EL-EV-222,DOC-EV-222,paragraph,,,,,issue,UAT reconciliation defects increased above exit threshold this week.,,,,5
+EL-EV-223,DOC-EV-223,paragraph,,,,,audit,Audit evidence package is incomplete for automated journal approval controls.,,,,6
+EL-EV-224,DOC-EV-224,paragraph,,,,,financial,P200 forecast is 480000 over baseline due to remediation work.,,,,7
+EL-EV-225,DOC-EV-225,paragraph,,,,,status,P200 changed from amber last week to red this week because blockers worsened and dependencies missed dates.,,,,8

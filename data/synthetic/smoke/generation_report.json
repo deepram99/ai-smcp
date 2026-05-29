@@ -1,0 +1,26 @@
+{
+  "mode": "smoke",
+  "tables": {
+    "programs": 1,
+    "projects": 5,
+    "workstreams": 1,
+    "milestones": 2,
+    "status_snapshots": 2,
+    "risks": 2,
+    "issues": 2,
+    "dependencies": 3,
+    "decisions": 2,
+    "actions": 1,
+    "financials": 1,
+    "resources": 1,
+    "evidence_register": 8,
+    "documents": 8,
+    "document_elements": 8,
+    "doc_chunks": 8,
+    "row_narratives": 10,
+    "graph_edges": 7
+  },
+  "questions": 8,
+  "current_week": "2026-05-25",
+  "prior_week": "2026-05-18"
+}

@@ -1,0 +1,21 @@
+project:
+  name: ai-smcp
+  root: C:/ai-smcp
+
+defaults:
+  data_mode: smoke
+  access_role: steering_committee
+
+paths:
+  inbox: C:/ai-smcp/data/inbox
+  raw: C:/ai-smcp/data/raw
+  processed: C:/ai-smcp/data/processed
+  structured: C:/ai-smcp/data/structured
+  synthetic: C:/ai-smcp/data/synthetic
+  faiss_indexes: C:/ai-smcp/indexes/faiss
+  keyword_indexes: C:/ai-smcp/indexes/keyword
+  graph_indexes: C:/ai-smcp/indexes/graph
+  index_manifests: C:/ai-smcp/indexes/manifests
+  logs: C:/ai-smcp/logs
+  cache: C:/ai-smcp/cache
+  objects: C:/ai-smcp/objects

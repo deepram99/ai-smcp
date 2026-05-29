@@ -1,0 +1,4 @@
+dependency_id,project_id,depends_on_project_id,description,required_by,status,evidence_id
+D-101,P200,P100,Test data refresh from P100 is late and blocks UAT replay.,2026-05-25,missed,EV-218
+D-104,P200,P400,IAM role-mapping dependency from P400 is incomplete for journal approvers.,2026-05-26,missed,EV-219
+D-108,P200,P300,Reporting validation dependency from P300 blocks finance sign-off.,2026-05-30,at_risk,EV-220
