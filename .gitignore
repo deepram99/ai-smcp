@@ -1,0 +1,39 @@
+# Python cache/venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# R session artifacts
+.Rhistory
+.RData
+.Ruserdata
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temp
+logs/**/*.log
+tmp/
+tmp_*.json
+
+# Runtime-generated local state
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/ingestion_state.json
+indexes/faiss/*.faiss
+indexes/faiss/*.npy
+indexes/faiss/smoke_fallback_vectors.json
+indexes/graph/*.json
+indexes/keyword/*.json
+indexes/manifests/*.json
+
+# Keep tracked examples under inbox; ignore ad-hoc drops
+data/inbox/**/tmp_*
+data/inbox/**/scratch*
