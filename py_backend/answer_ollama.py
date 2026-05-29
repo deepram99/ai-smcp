@@ -58,20 +58,21 @@ def build_grounded_prompt(question: str, evidence_ledger: list[dict[str, Any]], 
         graph_path = row.get("graph_path", "")
         suffix = f" graph_path={graph_path}" if graph_path else ""
         evidence_lines.append(f"- [{eid}] {text}{suffix}")
+    intent = str(context_packet.get("intent", "general_pm_question"))
     return "\n".join([
         "You are a PM Tower analyst. Answer ONLY from the evidence below.",
         "Rules:",
         "- Every factual sentence must include one or more bracket citations like [EV-221].",
         "- Do not say the evidence is unclear when the cited evidence directly answers the question.",
         "- Do not invent owners, dates, statuses, amounts, or decisions.",
-        "- Use this exact structure:",
-        "  1. Why P200 is red",
-        "  2. What changed since last week",
-        "  3. Decisions needed this week",
-        "  4. Confidence",
-        "- Keep the answer under 220 words.",
+        "- Answer only what was asked; do not add extra sections unless explicitly requested.",
+        "- If the question asks for one fact, return one concise sentence with citation.",
+        "- If the question asks for a list, return a short flat list with citations.",
+        "- Never include generic boilerplate (for example: 'change since last week', 'decisions needed', or 'confidence') unless the question asks for it.",
+        "- Keep the answer under 140 words.",
         "",
         f"Question: {question}",
+        f"Intent: {intent}",
         f"Context: {json.dumps(context_packet, default=str)}",
         "",
         "Evidence ledger:",
